@@ -13,7 +13,7 @@
 
   },
 
-  "license": "CC BY-NC",
+  "license": "CC BY-NC-SA",
 
   "environment": "*",
   "entrypoints": {

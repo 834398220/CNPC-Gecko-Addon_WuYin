@@ -34,6 +34,11 @@ processResources {
     filesMatching("fabric.mod.json") {
         filter { line -> line.replace('${version}', project.version.toString()) }
     }
+    // 把根目录 LICENSE 复制进 jar，发布时用户能在模组包里直接看到协议全文
+    from('.') {
+        include 'LICENSE'
+        into ''
+    }
 }
 
 

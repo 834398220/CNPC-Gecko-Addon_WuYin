@@ -154,4 +154,20 @@ A：不需要。本模组基于 **CNPC 的 Fabric 版（CustomNPCs-Unofficial）
 
 ## 七、许可
 
-本模组以 **CC BY-NC** 协议发布，仅限非商业用途。
+本模组以 **CC BY-NC-SA 4.0**（知识共享 · 署名 · 非商业性使用 · 相同方式共享）协议发布。
+
+| 条款 | 含义 |
+| ---- | ---- |
+| **署名（BY）** | 使用、分发、展示本作品时，必须保留原作者「无垠」的署名信息 |
+| **非商业性使用（NC）** | 不得将本作品用于任何商业目的 |
+| **相同方式共享（SA）** | 若基于本作品改编、再创作，衍生作品必须**同样采用 CC BY-NC-SA 4.0** 发布 |
+
+协议全文（中文）：<https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh>
+协议全文（法律文本）：<https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode>
+
+> 本作品为二次创作，基于 **CNPC-Gecko-Addon 原版（作者 Goodbird，2023）** 修改，并依赖
+> **GeckoLib（MIT）** 与 **CustomNPCs（CustomNPCs-Unofficial）**。上游作品的权利与协议以
+> 各自官方声明为准，本作品以本页协议发布。
+>
+> 平台发布时请选择对应协议：Modrinth 选 **CC BY-NC-SA**，CurseForge 选
+> **Attribution-NonCommercial-ShareAlike**（即同一协议）。
