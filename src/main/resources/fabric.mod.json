@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "cnpcgeckoaddon",
+  "version": "${version}",
+
+  "name": "[变色龙无垠版] CNPC-Gecko-Addon",
+  "description": "让 CustomNPCs 的 NPC 也能穿上 GeckoLib 制作的 3D 模型和动画。用自带的图形化编辑器，把待机、行走、攻击、受伤、死亡动画挂到 NPC 身上，碰撞箱尺寸也能自动跟着模型同步。",
+  "authors": [
+    "无垠"
+  ],
+  "contact": {
+
+  },
+
+  "license": "CC BY-NC",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.goodbird.cnpcgeckoaddon.CNPCGeckoAddon"
+    ],
+    "client": [
+      "com.goodbird.cnpcgeckoaddon.CNPCGeckoAddonClient"
+    ]
+  },
+  "mixins": [
+    "mixins.cnpcgeckoaddon.json"
+  ],
+  "accessWidener": "cnpcgeckoaddon.accesswidener",
+
+  "depends": {
+    "fabricloader": ">=0.15.6",
+    "fabric-api": ">=0.91",
+    "minecraft": ">=1.21",
+    "geckolib": ">=4.8.2",
+    "customnpcs": "*"
+  }
+}
