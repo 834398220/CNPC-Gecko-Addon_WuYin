@@ -83,9 +83,6 @@ repositories {
         name = "ParchmentMC"
         url = "https://maven.parchmentmc.net/"
     }
-    flatDir {
-        dirs 'lib'
-    }
     maven {
         name = 'GeckoLib'
         url 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
